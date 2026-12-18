@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+
+# Run logs
+log.txt
+*.log
+
+# Data (not included in the repo)
+data/
+support_tickets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
