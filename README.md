@@ -84,7 +84,7 @@ The prompt tells the model to escalate when the retrieved docs don't answer the 
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/<your-username>/support-ticket-agent.git
+git clone https://github.com/<pranaviyalala-hub>/support-ticket-agent.git
 cd support-ticket-agent
 
 python -m venv venv
